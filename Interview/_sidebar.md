@@ -56,4 +56,5 @@
     - [Multi-Agent 编排](Interview/ai-multi-agent.md)
     - [Agent / RAG 评测](Interview/ai-evaluation.md)
     - [本体建模与知识图谱](Interview/ai-ontology.md)
+    - [FDC 告警根因分析：端到端示例](Interview/fdc-root-cause-example.md)
   - [可观测性（日志 / 指标 / 链路追踪）](Interview/observability.md)
